@@ -1,0 +1,535 @@
+[
+  {
+    "title": "Green synthesis of MgO nanoparticles and its antibacterial properties",
+    "year": 2023,
+    "authors": [
+      "Rajeshwari B. Rotti",
+      "D.V. Sunitha",
+      "Ramya Manjunath",
+      "Arpita Roy",
+      "Shilpa Borehalli Mayegowda",
+      "A. P. Gnanaprakash",
+      "Saad Ali Alghamdi",
+      "Mazen Mohammed Almehmadi",
+      "Osama Abdulaziz",
+      "Mamdouh A. Allahyani",
+      "Abdulelah Aljuaid",
+      "Ahad Amer Alsaiari",
+      "Sami Sadagah Ashgar",
+      "Ahmad O. Babalghith",
+      "Amal Ezzat Abd El-Lateef",
+      "Elshiekh Babiker Adam Khidir"
+    ],
+    "journal": "Frontiers in Chemistry",
+    "doi": "https://doi.org/10.3389/fchem.2023.1143614",
+    "url": "https://doi.org/10.3389/fchem.2023.1143614",
+    "open_access_url": "https://www.frontiersin.org/articles/10.3389/fchem.2023.1143614/pdf",
+    "abstract": "Magnesium oxide nanostructured particles (NP) were prepared using a simple solution combustion technique using different leaf extracts such as Mangifera indica (Mango - Ma), Azadirachta indica (Neem—Ne), and Carica papaya (Papaya—Pa) as surfactants. The highly crystalline phase of MgO nanostructures was confirmed by PXRD and FTIR studies for 2 h 500°C calcined samples. To analyze the characteristics of obtained material–MaNP, NeNP, and PaNP for dosimetry applications, thermoluminescence (TL) studies were carried out for Co-60 gamma rays irradiated samples in the dose range 10–50 KGy; PaNP and NeNP exhibited well-defined glow curve when compared with MaNP samples. In addition, it was observed that the TL intensity decreases, with increase in gamma dose and the glow peak temperature is shifted towards the higher temperature with the increase in heating rate. The glow peak was segregated using glow curve deconvolution and thermal cleaning method. Kinetic parameters estimated using Chen’s method, trap depth (E), and frequency factor (s) were found to be 0.699, 7.408, 0.4929, and 38.71, 11.008, and 10.71 for PaNP, NeNP, and MaNP respectively. The well-resolved glow curve, good linear behavior in the dose range of 10–50, KGy, and less fading were observed in PaNP as compared with MaNP and NeNP. Further, the antibacterial activity was checked against human pathogens such as Escherichia coli, Staphylococcus aureus, and Pseudomonas aeruginosa. A visible zone of clearance was observed at 200 and 100 μg/mL by the PaNP and NeNP, indicating the death of colonies by the nanoparticles. Therefore, PaNP nanomaterial is a potential phosphor material for dosimetry and antibacterial application compared to NeNP and MaNP.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Assessment of the bioactivity of bioinspired magnesium oxide nanoparticles from the Azadirachta indica extract",
+    "year": 2024,
+    "authors": [
+      "Laila M. Al-Harbi",
+      "Mohammed Ezzeldien",
+      "Ahmed A. Elhenawy",
+      "Alaa Hassan Said"
+    ],
+    "journal": "Frontiers in Bioengineering and Biotechnology",
+    "doi": "https://doi.org/10.3389/fbioe.2024.1480694",
+    "url": "https://doi.org/10.3389/fbioe.2024.1480694",
+    "open_access_url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2024.1480694/pdf",
+    "abstract": "Azadirachta indica (neem) extract was used to biologically synthesize magnesium oxide nanoparticles (MgO NPs). The synthesized NPs were characterized using X-ray diffraction (XRD), thermogravimetric analysis (TGA), transmission electron microscopy (TEM), scanning electron microscopy (SEM), Fourier-transform infrared (FTIR), and UV-vis spectroscopy. Antioxidant, anticancer, antibacterial, antidiabetic, and anti-inflammatory activities were analyzed for the synthesized MgO NPs and neem extract. The obtained results confirmed the synthesis of spherical magnesium oxide nanoparticles with an average particle size of 23 nm using XRD. The samples exhibited good thermal stability and high stability in biological media. Compared to the neem extract and chemically synthesized magnesium oxide nanoparticles, the bioinspired magnesium oxide nanoparticles showed considerable free radical scavenging activity, with an IC50 value of 69.03 μg/mL. In addition, they reflected high selectivity to liver hepatic cancer cells with an IC50 value of 94.85 μg/mL without inducing any damage to human umbilical vein endothelial cells. The antibacterial activity of the bioinspired magnesium oxide nanoparticles demonstrated comparable effectiveness in treating both Gram-positive and Gram-negative bacterial strains. Furthermore, the produced bioinspired magnesium oxide nanoparticles showed a high percentage of inhibition for both α-amylase and α-glucosidase enzymes with an IC50 value of 61. 53 and 50.6 μg/mL, respectively. In addition, the bioinspired magnesium oxide nanoparticles also showed a higher denaturation inhibition percentage with an IC50 value of 6.66 μg/mL, indicating strong anti-inflammatory action. These enhanced abilities usher in a new bioinspired magnesium oxide nanoparticle bio-application era. Consequently, further in vivo studies are needed to assess the kinetic properties of these nanoparticles.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Enhanced Optical and Dielectric Behaviour in Green-Synthesized MgO– Azadirachta Indica Nanoparticles for Optoelectronic Applications",
+    "year": 2026,
+    "authors": [
+      "R. Zema Ferin",
+      "T. Gunachitra",
+      "S. Pugazhendhi",
+      "N. Jesmin",
+      "D. Sankar",
+      "M. Vimalan",
+      "M. Gulam Mohamed"
+    ],
+    "journal": "ECS Journal of Solid State Science and Technology",
+    "doi": "https://doi.org/10.1149/2162-8777/ae385a",
+    "url": "https://doi.org/10.1149/2162-8777/ae385a",
+    "open_access_url": "https://doi.org/10.1149/2162-8777/ae385a",
+    "abstract": "The MgO nanoparticles were synthesized using Azadirachta indica leaf extracts as natural reducing and stabilizing agents. XRD analysis confirmed the crystallinity of MgO nanoparticles with distinct peaks corresponding to the cubic phase and 13.74 nm crystallite sizes. FTIR spectroscopy showed a characteristic peak around 665 cm −1 , confirming the formation of Mg-O bonds, along with extra peaks which correspond to phytochemical groups from the plant extract. FESEM morphological studies exhibited nearly spherical formations with a uniform and homogeneous particle distribution. The EDX spectrum verified the elemental purity by showing only magnesium and oxygen. The UV–visible absorption peak appeared around 270 nm, and the optical band gap calculated from Tauc’s relation was approximately 4.60 eV, indicating strong optical activity. According to the findings, Azadirachta indica -assisted MgO nanoparticles are efficient, eco-friendly, recyclable and suitable for opto-electronic applications.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Azadirachta indica-assisted green synthesis of magnesium oxide nanoparticles for degradation of Reactive Red 195 dye: a sustainable environmental remedial approach",
+    "year": 2023,
+    "authors": [
+      "Shumaila Kiran",
+      "Hasan B. Albargi",
+      "Gulnaz Afzal",
+      "Ume Aimun",
+      "Muhammad Naveed Anjum",
+      "Muhammad Bilal Qadir",
+      "Zubair Khaliq",
+      "Mohammed Jalalah",
+      "Muhammad Irfan",
+      "Mohammad  Margub Abdullah"
+    ],
+    "journal": "Applied Water Science",
+    "doi": "https://doi.org/10.1007/s13201-023-02000-6",
+    "url": "https://doi.org/10.1007/s13201-023-02000-6",
+    "open_access_url": "https://link.springer.com/content/pdf/10.1007/s13201-023-02000-6.pdf",
+    "abstract": "Abstract A variety of industries employ synthetic azo dyes. However, the biosphere is being damaged by the unused/leftover azo dyes, which pose a danger to all living things. Therefore, treating them to shield the environment from the potential harm of azo dyes is crucial. Bio-sorption is a cheap and effective mode for eliminating toxic dyes in the environment. The current work focused on synthesizing magnesium oxide (MgO) nanoparticles using an aqueous leaf extract of neem ( Azadirachta indica ). The XRD and SEM analyses of MgO nanoparticles indicated the crystalline nature of MgO nanoparticles with a cubic structure, and the size was around 90–100 nm. FTIR analysis showed the presence of a stretching frequency peak at 550 cm −1 , confirming the Mg–O bond. The surface analysis revealed the cluster form of the synthesized nanoparticles. The UV–visible absorption peak for MgO nanoparticles was found at 294 nm and band gap of 4.52 eV. In order to eliminate the Reactive Red 195 dye, MgO nanoparticles were used. At pH 4, 40 °C, 0.02% dye concentration, and 0.003 g/L catalyst amount, the highest degree of decolorization (91%) was seen. Decreased total organic carbon (TOC) and the chemical oxygen demand (COD) percent were 84.33% and 81.3%, respectively. The proposed mechanism of target dye degradation was also investigated. MgO NPs were found to be effective in their catalytic behavior toward the degradation of Reactive Red 195 dye up to five cycles with almost no change in their catalytic activity.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green Synthesis and Characterization of Magnesium Oxide Nanoparticles from Leaf Extracts of Amaranthus retroflexus and Azadirachta indica",
+    "year": 2023,
+    "authors": [
+      "S. Sagar Dhage",
+      "D. P. Biradar",
+      "Y. R. Aladakatti",
+      "S. S. Chandashekhar",
+      "Ravikumar Hosamani"
+    ],
+    "journal": "International Journal of Environment and Climate Change",
+    "doi": "https://doi.org/10.9734/ijecc/2023/v13i92225",
+    "url": "https://doi.org/10.9734/ijecc/2023/v13i92225",
+    "open_access_url": "https://journalijecc.com/index.php/IJECC/article/download/2225/4388",
+    "abstract": "Among plant extracts, neem leaf extract was found effective for successful synthesis of MgO nanoparticles. The main phytochemicals present in neem leaf extract acts as reducing and capping agents for synthesis of MgO nanoparticles. The bio reduced MgO nanoparticles were characterized by using surface plasmon resonance analysis (UV–Vis spectroscopy), particle size and distribution analysis (PSA), surface morphology analysis (SEM) and elemental distribution analysis (EDX). The UV–Vis spectral analysis confirmed that the maximum absorption at 279 nm range corresponds to the intrinsic band gap of MgO nanoparticles. Particle size analyzer confirmed synthesized particles are of nanoscale i.e., 48.1 nm. SEM images confirmed synthesized nanoparticles were found to be relatively oval shaped and EDX confirmed peak is of MgO nanoparticles. This is a simple and effective method which could be an alternative for chemical and physical methods for the large-scale production of MgO nanoparticles.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "State-of-the-Art Neem Leaf Extract-Assisted Green MgO Nanoparticles for Multifaceted Applications",
+    "year": 2025,
+    "authors": [
+      "Sanju Yadav",
+      "Seema",
+      "Bhuvi Sachdeva",
+      "Vipasha Vipasha",
+      "Kanishka Maurya",
+      "Harsh Sable",
+      "Manisha Bhutani",
+      "Vishal Chaudhary"
+    ],
+    "journal": "Springer Proceedings in Materials",
+    "doi": "https://doi.org/10.1007/978-981-96-5166-5_6",
+    "url": "https://doi.org/10.1007/978-981-96-5166-5_6",
+    "open_access_url": "https://doi.org/10.1007/978-981-96-5166-5_6",
+    "abstract": "",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Synthesis and characterization of MgO nanoparticles using chemical reducing agents and leaf extract of neem",
+    "year": 2023,
+    "authors": [
+      "K. M. KAVYA PRAKASH",
+      "V. Prakash",
+      "V. Prakash"
+    ],
+    "journal": "Materials Today Proceedings",
+    "doi": "https://doi.org/10.1016/j.matpr.2023.04.282",
+    "url": "https://doi.org/10.1016/j.matpr.2023.04.282",
+    "open_access_url": "https://doi.org/10.1016/j.matpr.2023.04.282",
+    "abstract": "",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Enhancing food preservation with nanotechnology and herbal extract: to combat pathogenic microorganisms from spoiled vegetables",
+    "year": 2026,
+    "authors": [
+      "Sreya Achary",
+      "Viral Shukla",
+      "Yadvendra Kumar Agrawal"
+    ],
+    "journal": "Inorganic and Nano-Metal Chemistry",
+    "doi": "https://doi.org/10.1080/24701556.2026.2616650",
+    "url": "https://doi.org/10.1080/24701556.2026.2616650",
+    "open_access_url": "https://doi.org/10.1080/24701556.2026.2616650",
+    "abstract": "Vegetables are vital dietary components but are highly perishable due to microbial contamination. This study aimed to isolate and identify pathogenic bacteria from spoiled vegetables and to evaluate the antimicrobial and antioxidant potential of herbal and metallic nanoparticles to enhance shelf life. Fourteen spoiled vegetable samples yielded eleven bacterial isolates were identified through biochemical tests and MALDI-TOF analysis. Neem (Azadirachta indica), zinc, and magnesium nanoparticles were synthesized and characterized using SEM, FTIR, Zeta potential, particle size, and XRD analyses.The mean particle sizes were 297.7 nm Neem (Azadirachta indica)), 401.9 nm (Zn), and 2809.9 nm (Mg), with zeta potential values of −11.7 mV (Neem), −10.3 mV (Zinc), and −15 mV (Magnesium), respectively. Neem (Azadirachta indica) and Zinc oxide nanoparticles exhibited significantly higher antibacterial and antioxidant activities compared to MgO nanoparticles (p < 0.05). Direct application of nanoparticles on vegetables improved texture, appearance, and shelf stability. These results suggest that green-synthesized neem, zinc, and magnesium nanoparticles offer a promising natural alternative to chemical preservatives for food preservation.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green Synthesis of Nano‐Sized Metal Oxides (Ag2O, CuO, ZnO, MgO, CaO, and TiO2) Using Plant Extract for a Sustainable Environment",
+    "year": 2025,
+    "authors": [
+      "Sanjana Afrin Disha",
+      "Md. Sahadat Hossain",
+      "Md. Lawshan Habib",
+      "Samina Ahmed"
+    ],
+    "journal": "Nano Select",
+    "doi": "https://doi.org/10.1002/nano.70000",
+    "url": "https://doi.org/10.1002/nano.70000",
+    "open_access_url": "https://doi.org/10.1002/nano.70000",
+    "abstract": "ABSTRACT The demand for green synthesis of metal oxide nanomaterials is increasing tremendously to achieve sustainable development goals and for a clean environment. Simultaneously, metal oxides hold significant importance across various fields, such as catalysis, semiconductors, ceramics, photocatalysis, sensors, medicine, and energy storage, and so forth. The green synthesis process eliminates the use of toxic chemicals in the synthesis process. Different natural solvents (plant extracts) are widely utilized to synthesize metal oxides while maintaining a green environment. The extensively used plant extracts are Lawsonia inermis, Centella asiatica, Azadirachta indica, Moringa olifera, Papaya leaves, Paeonia emodi, Pavetta indica, Cyathea nilgiriensis, Callistemon lanceoletus, Rhaamnus virgata, Daphena alpina, Zephyranthes rosea, Common hops, Gloriosa superba, Thymus vulgaris, Ixoro coccinea, Cassia auriculata, Lanata camara, and so forth, for green synthesis of Ag2O, CuO, ZnO, MgO, CaO, and TiO2 nanoparticles (NPs). The synthesis process and the reaction parameters are very crucial for tuning the properties of nanomaterials. In this review, the synthesis process using plant extract is explored along with the reaction parameter's effects on the morphology of the final product. And Fourier Transform Infrared (FTIR) spectroscopy was evaluated for the metal oxides to show the importance of FTIR in inorganic compound analysis.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green Synthesis of Nanoparticles For Sustainable Degradation of Pesticide Contaminants In Water",
+    "year": 2025,
+    "authors": [
+      "Tayyaba Jamil Awan",
+      "Heba Mohamed Alqassab",
+      "Sayed Ahmed Alalawi",
+      "Zainab Ali Mohammed",
+      "Hayat Abdulla Yusuf"
+    ],
+    "journal": null,
+    "doi": "https://doi.org/10.12785/ugric/2025013",
+    "url": "https://doi.org/10.12785/ugric/2025013",
+    "open_access_url": "https://doi.org/10.12785/ugric/2025013",
+    "abstract": "Pesticides used in agricultural and industrial sectors can be infiltrated into the soil and water causing certain illnesses such as cancer, birth defects, nausea, and weakened immune system. Therefore, studies are directed on methods to deal with contaminated agricultural and industrial wastes. Chemical degradation is one of the most studied methods recently utilized in order to remove these pesticides. The catalyst synthesized using natural resources are proven to be effective and eco-friendly. This study aims to minimize the side effects of the chemical-based nanoparticles and utilize a more sustainable approach such as green synthesis of Ca-Fe3O4, Ag- Fe3O4, Ca-MgO and Ag-MgO using extracts of Henna, Neem, and Knar leaves, to test these nanoparticle’s potential applicability for degrading Dazomet, and to enhance the degradation by synthesizing composite nanoparticles. The degradation was performed using adsorption on 5 mg catalyst in 100 ml of 0.04 M Dazomet solution for a duration of 30 minutes, the results indicated that the Ferrite-based catalysts degraded Dazomet quite effectively than the Magnesium oxide. The Ag- Fe3O4 synthesized by Neem and Knar exhibited 67.25% and 54.15% degradation, while via Henna extract displayed leeching thus making it impractical to be compared further. Moving on, the degradation of Ca- Fe3O4 prepared with all extracts was relatively insignificant. To optimize Ca- Fe3O4, nanocomposite particles of Ag-Ca- Fe3O4 in a ratio of 50:50 for Ag :Ca by Neem and Knar were formulated. This illustrated that Knar nanocomposite particles are more efficient with a degradation of 81.09% within 30 minutes.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Characterization of chitosan-based edible coatings enriched with oil palm empty fruit bunch liquid smoke and neem extract",
+    "year": 2026,
+    "authors": [
+      "Muhammad Faisal",
+      "Siswanda Siswanda",
+      "Mukhlisien Mukhlisien",
+      "Hanifah Rosyidah",
+      "Sufi Khadarsih",
+      "Hera Desvita"
+    ],
+    "journal": "Journal of Ecological Engineering",
+    "doi": "https://doi.org/10.12911/22998993/214813",
+    "url": "https://doi.org/10.12911/22998993/214813",
+    "open_access_url": "https://www.jeeng.net/pdf-214813-136314?filename=Characterization-of-chito.pdf",
+    "abstract": "This study developed a chitosan-based edible coating enriched with liquid smoke derived from the pyrolysis of oil palm empty fruit bunches (OPEFB) and neem (Azadirachta indica) leaf extract as a sustainable alternative to synthetic packaging.The coating was prepared using liquid smoke (1-3% v/v), gelatin (1% w/w), chitosan (1% w/w), and neem extract (2%).Liquid smoke was obtained through OPEFB pyrolysis at 300-380 °C.The coatings were characterized using Fourier transform infrared spectroscopy (FTIR) and X-ray fluorescence (XRF), and evaluated for total flavonoid content, minimum inhibitory concentration (MIC), minimum bactericidal concentration (MBC), and antimicrobial activity against Gram-positive and Gram-negative bacteria using the Kirby-Bauer disk diffusion method.FTIR spectra confirmed the presence of hydroxyl, amine, and phenolic groups responsible for structural stability and antimicrobial functionality, while mineral components such as P₂O₅, MgO, and CaO enhanced the film matrix.The formulation containing 1% liquid smoke derived at 340°C showed the highest flavonoid content and strongest antimicrobial effect against Escherichia coli, Salmonella Typhimurium, Staphylococcus aureus, and Bacillus subtilis.Inhibition zones were classified as strong against E. coli (14.87-17.57mm) and S. Typhimurium (11.77-12.09mm), and moderate against S. aureus (7.25-8.44 mm) and B. subtilis (9.79-10.39mm).These results indicate that antimicrobial activity was influenced not only by flavonoid concentration but also by synergistic effects of other bioactive compounds.The developed coating shows potential as a natural food preservative while supporting circular economy practices through agricultural waste utilization.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Engineering ZnO─MgO Nanocomposites for Highly Efficient Sunlight‐Driven Photocatalytic Degradation and Antibacterial Applications",
+    "year": 2026,
+    "authors": [
+      "Shubhangi N. Kotkar",
+      "Gunwant P. Gadekar",
+      "Dhanashri S. Panchbhai",
+      "Suchita T. Peddiwar",
+      "C. M. Nandanwar",
+      "Subedar Prasad",
+      "Suresh B. Rewatkar"
+    ],
+    "journal": "ChemistrySelect",
+    "doi": "https://doi.org/10.1002/slct.74318",
+    "url": "https://doi.org/10.1002/slct.74318",
+    "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/slct.74318",
+    "abstract": "ABSTRACT In this study, ZnO (Z1C6), MgO (M1C6), and ZnO─MgO nanocomposites were synthesized using facile co‐precipitation method. The ZnO─MgO nanocomposites (NCs) were synthesized with varying compositions [MZ1C6 (ZnO─MgO 1:1), MZ2C6 (ZnO─MgO 2:1), and MZ3C6 (ZnO─MgO 3:1)], using a co‐precipitation method. In this work, MgO was incorporated as a band‐structure modulator and defect‐engineering agent to promote interfacial charge separation and endorsing the photocatalytic activity under solar light. The synthesized products were characterized by x‐ray diffraction (XRD), high‐resolution transmission electron microscopy (HRTEM), energy‐dispersive x‐ray spectroscopy (EDAX), field emission scanning electron microscopy (FESEM), and UV–visible spectrophotometric analysis. The optimized ZnO─MgO (3:1) nanocomposites at pH 9 of the dye solution with 50 mg catalyst loading show almost 100% of photocatalytic degradation in 30 min for methylene blue (MB) under sunlight, with a rate constant of 0.148 min −1, confirming rapid degradation dynamics. Advanced mechanistic investigation demonstrated that MgO acts as an electron‐trapping domain while ZnO serves as a hole‐rich photocatalytic center. The nanocomposites exhibited strong recyclability and better antibacterial activity towards both S. aureus and E. coli . Nanocomposite MZ1C6 shows a zone of inhibition of 16 mm for S. aureus . This study demonstrates the potential of ZnO─MgO nanocomposites as effective agents for environmental and antimicrobial applications.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green and Facile Approach for the Synthesis of ZnO/MgO Nanocomposite using Azadirachta indica Leaf Extract: Characterization and Photocatalytic Activity",
+    "year": 2023,
+    "authors": [
+      "Poonam Dwivedi",
+      "Honey Satiya",
+      "Indu Jatrana"
+    ],
+    "journal": "Research Journal of Chemistry and Environment",
+    "doi": "https://doi.org/10.25303/2706rjce051057",
+    "url": "https://doi.org/10.25303/2706rjce051057",
+    "open_access_url": "https://doi.org/10.25303/2706rjce051057",
+    "abstract": "In this study, biomolecules of the aqueous leaf extract of Azadirachta indica were used as a green catalyst for the synthesis of bimetallic- ZnO/MgO nanocomposites (ZM NCs). The function of biomolecules for the fabrication of biosynthesized ZM NCs was studied by FT-IR spectroscopy while the existence of both MgO and ZnO in ZM NCs was confirmed by SEM and TEM micrographs. Results of EDX spectroscopy with element mapping revealed the homogenous distribution of magnesium and zinc in the as-prepared nanocomposites. Powder XRD analysis reflects the polycrystalline nature of NCs with crystallite size ~33nm whereas XPS analysis confirmed the formation of ZnO-MgO heterojunction in ZnO/MgO NCs. In addition, biosynthesized and characterized ZMNCs were evaluated for photodegradation performance using methylene blue solution (40ppm) under visible light irradiation. The achieved degradation efficiency of ZnO/MgO NCs (95.7%) was higher compared to biosynthesized monometallic nanoparticles {ZnO (82.4% and MgO (80.1%)}.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Thermoacoustic and Molecular Interaction Studies of MgO Nanoparticle Dispersed SEBS Solutions",
+    "year": 2026,
+    "authors": [
+      "M. Sophia",
+      "S. Ravichandran",
+      "S. Suresh"
+    ],
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "doi": "https://doi.org/10.5281/zenodo.23273712",
+    "url": "https://doi.org/10.5281/zenodo.23273712",
+    "open_access_url": "https://doi.org/10.5281/zenodo.23273712",
+    "abstract": "Ultrasonic studies of polymer blends containing polar and non-polar constituents provide valuable insights into intermolecular interactions and the physicochemical behaviour of liquid mixtures. In the present study, MgO nanoparticles were synthesised through a green approach using Azadirachta indica leaf extract and potassium permanganate as the precursor at room temperature. The synthesised nanoparticles were characterised using Fourier-transform infrared spectroscopy (FTIR) and X-ray diffraction (XRD) analyses to identify their functional groups and crystalline structure. In addition, their adsorption, thermodynamic, desorption, and antimicrobial properties were investigated to evaluate their functional characteristics. The prepared MgO nanoparticles were subsequently dispersed in SEBS-based solutions to develop MgO nanofluids. Ultrasonic measurements were performed using an ultrasonic interferometer to evaluate important thermoacoustic and physicochemical parameters, including ultrasonic velocity, density, viscosity, and thermal conductivity. The variation of these parameters with nanoparticle concentration provides information regarding molecular interactions, structural rearrangements, and intermolecular forces within the nanofluid system. The results indicate that the incorporation of green-synthesised MgO nanoparticles significantly influences the thermoacoustic behaviour of the SEBS-based system. These findings demonstrate the potential of MgO–SEBS nanocomposites for functional materials and advanced energy-related applications, including battery and energy-storage technologies.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Application of green synthesized magnesium oxide nanoparticles to prolong commercial availability of Vitis vinifera L",
+    "year": 2024,
+    "authors": [
+      "Shahneela Mushtaq",
+      "Zubaida Yousaf",
+      "İrfan Anjum",
+      "Shahzeena Arshad",
+      "Arusa Aftab",
+      "Zainab Maqbool",
+      "Zainab Shahzadi",
+      "Riaz Ullah",
+      "Essam A. Ali"
+    ],
+    "journal": "Food Chemistry X",
+    "doi": "https://doi.org/10.1016/j.fochx.2024.101157",
+    "url": "https://doi.org/10.1016/j.fochx.2024.101157",
+    "open_access_url": "https://doi.org/10.1016/j.fochx.2024.101157",
+    "abstract": "The objective of the study was to extend shelf life of Vitis vinifera (L.) by the application of green synthesized Magnesium oxide nanoparticles. Aqueous leaf extract of Azadirachta indica A. juss. and various concentrations of 20 mM, 30 mM, and 40 mM solutions of Magnesium nitrate hexa hydrate salt, were used to synthesize nanoparticles of different size. The characterization of nanoparticles was done by SEM, XRD, and UV. The antimicrobial activity of MgO NPs was evaluated for Azospirilum brasilense and Trichoderma viride, representative of microbes responsible for V. vinifera fruits spoilage. Nanoparticles with crystal size of 28.60 nm has more pronounced effect against microbes. The Shelf life of the Vitis vinifera L. was evaluated by application of 28.60 nm MgO NPs through T1 (nanoparticles coated on packaging), T2 (nanoparticles coated directly on fruit) at 4 °C and 25 °C. T1 at 4 °C was effective to extend the shelf life of Vitis vinifera (L) for an average of 20 days.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green-Synthesized MgO Nanoparticles: Structural Insights and Antimicrobial Applications",
+    "year": 2025,
+    "authors": [
+      "Denisa-Maria Radulescu",
+      "Ionela Andreea Neacșu",
+      "Bogdan Ştefan Vasile",
+      "Vasile-Adrian Surdu",
+      "Ovidiu Oprea",
+      "Roxana Doina Trusca",
+      "Cristina Chircov",
+      "Roxana Cristina Popescu",
+      "Cornelia-Ioana Ilie",
+      "Lia-Mara Diţu",
+      "Veronica Drumea",
+      "Ecaterina Andronescu"
+    ],
+    "journal": "International Journal of Molecular Sciences",
+    "doi": "https://doi.org/10.3390/ijms26189021",
+    "url": "https://doi.org/10.3390/ijms26189021",
+    "open_access_url": "https://www.mdpi.com/1422-0067/26/18/9021/pdf?version=1758029599",
+    "abstract": "Magnesium oxide nanoparticles, or MgO NPs, have garnered a lot of attention because of their exceptional stability, biocompatibility, and antibacterial properties. However, many of the green production methods used today have limited mechanistic knowledge and low reproducibility. In order to get over these challenges, we created a standardized and environmentally friendly process for producing MgO NPs using orange peel extract, a naturally occurring biowaste source rich in phytochemicals that acts as a stabilizing and reducing agent. Active precursor alteration during synthesis was clearly shown by X-ray diffraction (XRD) and thermal analysis (TGA-FTIR), while imaging techniques showed extremely crystalline cubic-phase MgO nanoparticles that were about 9 nm in size. The NPs displayed an irregular shape between 10 and 40 nm and a positive surface charge of +11.74 mV. Terpenoids, polymethoxyflavones, fatty acids, and sugars all work in collaboration with direct nucleation, regulate particle growth, and stabilize the nanoparticles, according to GC-MS analysis. The MgO NPs showed remarkable cytocompatibility in biology, preserving >80% viability in fibroblast and osteoblast cell lines while causing distinct metabolic regulation in osteoblasts without changing the shape of the cells. Consistent moderate activity against a variety of pathogens was confirmed by antimicrobial and antibiofilm assays, with special effectiveness against Gram-positive bacteria and Pseudomonas aeruginosa biofilms. This study shows that these MgO NPs have good biocompatibility and antimicrobial qualities, indicating the need for more research for possible biomedical applications. It also clarifies the molecular role of phytochemicals in nanoparticle formation and provides a repeatable green synthesis pathway.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Experimental and computational insights: green synthesis, characterisation and application of MgO-NPs for adsorption-desorption of toxic metals and Sardol Black G dye from Tannery wastewater",
+    "year": 2026,
+    "authors": [
+      "Idris Asifau",
+      "K.I. Omoniyi",
+      "Elaoyi D. Paul",
+      "Yashim Zakka",
+      "Abuchi Elebo"
+    ],
+    "journal": "Waste Management Bulletin",
+    "doi": "https://doi.org/10.1016/j.wmb.2026.100305",
+    "url": "https://doi.org/10.1016/j.wmb.2026.100305",
+    "open_access_url": "https://doi.org/10.1016/j.wmb.2026.100305",
+    "abstract": "This investigation delineates the synthesis and comprehensive characterisation of magnesium oxide nanoparticles (MgO-NPs) employing Azadirachta indica leaf extract as a sustainable reducing agent, to develop an efficacious adsorbent for the concomitant removal of toxic heavy metals (Cd 2+ , Cr 6+ , and Pb 2+ ) and Sardol Black G (SBG) dye from ternary effluent systems, utilising Response Surface Methodology (RSM). The synthesised MgO-NPs were rigorously characterised using an array of spectroscopic and analytical techniques, including SEM-EDX, XRD, FT-IR, UV–Vis, BET, TGA, pHzpc, and N 2 adsorption–desorption isotherms. The systematic investigations were conducted to elucidate the effects of critical adsorption parameters, namely MgO-NPs dosage, adsorbate concentration, pH, and agitation time, on the percentage removal of target pollutants. The optimal conditions for maximal pollutant removal were determined to be: MgO-NPs dosage = 55 mg, agitation time = 70 min, adsorbate concentration = 100 mg/L, and pH = 4. The adsorption kinetics were modelled using pseudo-first-order (PFO), pseudo-second-order (PSO), and Elovich kinetics (EK) models, with the PFO model providing the best fit to the experimental data, indicating a physisorption-dominated process. The maximum adsorption capacities of MgO-NPs for Cd 2+ , Cr 6+ , Pb 2+ , and SBG dye molecules were determined to be 5.9156, 0.4936, 1.2750, and 3.3877 mg/g, respectively. These findings underscore the potential of MgO-NPs as an effective adsorbent for the remediation of pollutants from real wastewater systems.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Ecofriendly magnesium oxide nanoparticles: anticancer, antimicrobial, and antidiabetic potentials in vitro",
+    "year": 2025,
+    "authors": [
+      "Mohamed K. Y. Soliman",
+      "Adel Hussain Talib",
+      "R. Mahmoud",
+      "Zainab Anwar Ali",
+      "Halah H. Al-Haideri",
+      "Adil Abalkhail",
+      "Abdulkarim S. Binshaya",
+      "Mai Hamed Salem",
+      "Fatimah Oleyan Al-Otibi",
+      "Mohamed Taha Yassin"
+    ],
+    "journal": "AMB Express",
+    "doi": "https://doi.org/10.1186/s13568-025-01950-1",
+    "url": "https://doi.org/10.1186/s13568-025-01950-1",
+    "open_access_url": "https://amb-express.springeropen.com/counter/pdf/10.1186/s13568-025-01950-1",
+    "abstract": "This research on bioinspired magnesium oxide nanoparticles (MgO NPs) synthesized using orange peel extract (OPE) holds significant promise for improving the health and quality of life of individuals with disabilities. Phytochemical analysis for OPE was performed using recommended standard procedures, which confirmed that OPE served as a rich source of various essential phytochemicals. Response surface methodology was employed to optimize MgO synthesis and maximize nanoparticle yield. The results obtained from characterization (Uv, XRD, TEM, SEM, Zeta potential, EDX, DLS and FTIR) indicated the semispherical or quasi-spherical shape of MgO NPs with 53.3 nm in the mean size. The MgO NPs displayed antioxidant features, with the value of IC50 180.2 μg/mL. Additionally, MgO NPs had cancer therapy against the HeLa cervical cancerous cell line and (PC3) prostate cancerous cell line, where the IC50 was 179.4 µg/mL and 190.67 µg/mL correspondingly, while showing less toxicity toward the normal Vero cell line. The biosynthesized MgO NPs displayed significant antibacterial activity. The largest zone of inhibition was against Bacillus subtilis (27.57 mm, MIC 62.5 µg/mL), followed by Staphylococcus aureus (18.4 mm, MIC 62.5 µg/mL), Salmonella typhi (18.0 mm, MIC 125 µg/mL), and Klebsiella pneumoniae (16.8 mm, MIC 250 µg/mL). They also showed anti-biofilm activity against S. aureus ATCC 35556 and E. coli ATCC 25922 with inhibition of 69.6 and 55.5% respectively at 200 μg/mL. In addition, Biosynthesized MgO NPs demonstrated significant inhibitory activity against α-amylase as well as α-glucosidase enzymes, with IC50 76.71 μg/mL and 38.8 μg/mL, respectively.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Estimation of in vivo toxicity of MgO/ZnO core/shell nanoparticles synthesized by eco-friendly non-thermal plasma technology",
+    "year": 2022,
+    "authors": [
+      "Raghad Saadoon Mohammed",
+      "Kadhim Abdulwahid Aadim",
+      "Khalid A. Ahmed"
+    ],
+    "journal": "Applied Nanoscience",
+    "doi": "https://doi.org/10.1007/s13204-022-02608-1",
+    "url": "https://doi.org/10.1007/s13204-022-02608-1",
+    "open_access_url": "https://link.springer.com/content/pdf/10.1007/s13204-022-02608-1.pdf",
+    "abstract": "",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Editorial: Micro and nanoparticles for regenerative medicine",
+    "year": 2025,
+    "authors": [
+      "Aurore Van de Walle",
+      "Yang Zhang",
+      "Alessandro Polini",
+      "Riccardo Di Corato"
+    ],
+    "journal": "Frontiers in Bioengineering and Biotechnology",
+    "doi": "https://doi.org/10.3389/fbioe.2024.1548963",
+    "url": "https://doi.org/10.3389/fbioe.2024.1548963",
+    "open_access_url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2024.1548963/pdf",
+    "abstract": "The synthesis of micro-and nano-particles must be precisely controlled to achieve the desired shape and composition, as these characteristics profoundly influence their applicative efficacy. A large body of literature aims at constantly improving structure/function of these materials by refining synthesis procedures. Within it, a growing field of chemistry focuses on green synthesis methods to provide more sustainable alternatives while maintaining the bioactive efficiency of the particles. For instance, this Research Topic features a study on magnesium oxide (MgO) nanoparticles synthesized using Azadirachta indica (neem) extract (Al-Harbi et al., 2024). The produced MgO nanoparticles exhibit remarkable stability under heat and in biological media, alongside notable antioxidant, anti-inflammatory, and antibacterial properties. Aligned with this search for greener processes and materials, another featured study reviews the development of silk fibroin-based scaffolds for tissue engineering (Ma et al., 2024). Silk, biosynthesized by over 200,000 arthropod species -including the Bombyx mori moth, whose silk is the most characterized -offers a rich source of fibroin, a natural biopolymer. Silk fibroin stands out for its mechanical strength, biocompatibility, biodegradability, and structural tunability. It can be used alone or combined with other materials to enhance cell adhesion, proliferation, and differentiation.A focus in regenerative medicine consists in creating tissue alternatives to repair aging or diseased tissues and organs. It generally relies on the use of a scaffold for cell support. These scaffolds must meet precise guidelines to provide appropriate biomechanical and biochemical cues to facilitate cell adhesion and regulate phenotypic expression. Their conception thus requires control over shape, mechanical properties, and surface characteristics. The previously mentioned review on silk fibroin details the numerous possible processing techniques of this biomaterial (i.e. electrospinning, freeze-drying, solvent casting, gas foaming, particulate leaching, 3D printing) making it versatile and relevant for the repair of various tissues, including skin, bone, cartilage, blood vessel, and nerves (Ma et al., 2024). Nano-and micro-structuration of scaffolds is another approach to enhance scaffold features as explored in this research topic in a study that showcases the incorporation of graphene oxide to the pure hardystonite (used for bone repair) leading to the obtention of a porous nano-and microstructured hardystonite/reduced graphene oxide composite (Bagherpour et al., 2023). The produced biomaterial demonstrates enhanced osteogenic differentiation and mechanical strength. An additional study focuses on the nanoscale properties of biphasic calcium phosphate (BCP), also employed in bone repair (Su et al., 2023). Granular-shaped BCP nanoparticles were synthesized, and the nanoscale texturing of these materials enhanced biocompatibility and osteogenic features. Importantly, they demonstrated immunomodulatory effects by reducing the expression of proinflammatory cytokines in macrophages, even under lipopolysaccharide (LPS)-induced inflammatory conditions. The ability of BCP nanoparticles to restore osteogenesis impaired by inflammation underscores their dual role in promoting bone regeneration and modulating the immune response.Nanometer-scaled materials can provide stronger antibacterial features. The silver-copper bimetallic nanoparticles featured in this issue exemplify this strategy (Hao et al., 2024). Silver and copper nanoparticles have superior antibacterial effects compared to their bulk or micron-size counterparts. Furthermore, combining these nanomaterials rather than using them individually amplifies their antibacterial efficacy while minimizing cytotoxicity. These nanoparticles have dynamic interactions in biological environments through metal ions release and reactive oxygen species (ROS) generation, which collectively boost localized antibacterial activity, minimizing systemic side effects (Hao et al., 2024).Bioinspired MgO NPs also exhibited targeted effects. They show selective cytotoxicity against liver hepatic cancer cells in comparison to human umbilical vein endothelial ones, encouraging their potential in anticancer therapies (Al-Harbi et al., 2024). Additionally, they demonstrate significant antidiabetic activity through the inhibition of key enzymes like αglucosidase and α-amylase, along with robust anti-inflammatory effects via protein stabilization and cytokine regulation. Antioxidant activity is another critical aspect of bioactive particles. By scavenging free radicals, MgO NPs protect tissues from oxidative stress, a major contributor to inflammation and chronic diseases.Similarly, BCP nanomaterials have shown remarkable bioactivity. They mitigate inflammation in macrophages and enhance osteogenic processes by increasing alkaline phosphatase activity and upregulating osteogenesis-related genes, such as Runx2 and OPN (Su et al., 2023). Notably, BCP nanoparticles can reverse the detrimental effects of lipopolysaccharide (LPS)-induced inflammatory conditions on osteoblast activity. This dual functionality makes BCP nanoparticles promising candidates for applications in environments where inflammation impedes bone regeneration.The integration of micro-and nano-particles into regenerative medicine can not only support tissue regeneration but also actively engage in therapeutic processes. While these versatile biomaterials hold large promises, challenges still remain for their widespread adoption in the clinic. Among them, the assessment of long-term biocompatibility requires monitoring biomaterial evolution over years. It is a complex task, yet necessary, as these materials are designed to interact with biological systems over extended periods. Another challenge concerns their integration with advanced manufacturing, such as 3D printing, as well as the scalability and reproducibility of their manufacturing. This is necessary to ensure consistent production of high-quality particles for large-scale applications. In parallel to these technical hurdles come regulatory and translational barriers. However, as this field progresses and with sustained efforts to overcome these obstacles, we are optimistic that micro-and nanoparticles can pave the way for more effective medical solutions.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green-synthesized ZnO and MgO nanoparticles modulate physiology and antioxidant defense in maize under alkaline stress",
+    "year": 2025,
+    "authors": [
+      "Muhammad Iftikhar",
+      "Anis Ali Shah"
+    ],
+    "journal": "Functional Plant Biology",
+    "doi": "https://doi.org/10.1071/fp25200",
+    "url": "https://doi.org/10.1071/fp25200",
+    "open_access_url": "https://www.publish.csiro.au/fp/pdf/FP25200",
+    "abstract": "Alkaline stress severely impairs the growth and yield of Zea mays L. by disrupting physiological and biochemical functions. This study evaluated green-synthesized ZnO and MgO nanoparticles (NPs), prepared using neem and licorice extracts, for mitigating alkaline stress. NPs were nanosized, crystalline, and functionalized by phytochemicals, confirmed by scanning electron microscopy, FT-IR spectroscopy, UV-vis spectroscopy, and energy dispersive X-ray spectroscopy. A pot experiment using NPs (25-200 ppm) under control and alkaline stress assessed morphological, physiological, biochemical, and ionic responses. Alkaline stress reduced root fresh and dry weight to 2.60 and 0.66 g (-59.6%, -31.0%), shoot fresh and dry weight to 2.60 and 0.38 g (-59.6%, -70.0%), and chlorophyll a, b, and carotenoids to 1.31, 0.67, and 2.40 mg g-1 (-62.4%, -54.7%, -62.8%), whereas it increased malondialdehyde (MDA) (244.6%), H₂O₂ (457.7%), and relative membrane permeability (RMP) (55.9%). The combined ZnO (50 ppm) and MgO (50 ppm) treatment improved chlorophyll a, b, and carotenoids to 3.48, 1.48, and 6.45 mg g-1 (165.4%, 120.3%, 168.5%), and total soluble protein (392.8%), total protein (301.0%), proline (105.5%), glutathione (35.6%), and ascorbic acid (44.2%). Antioxidant enzymes increased, with superoxide dismutase at 29.52 U mg-1 (452.8%), peroxidase at 24.44 U mg-1 (862%), and ascorbate peroxidase at 51.62 U mg-1 (560%), whereas MDA, H2O2, and RMP (-78.1%) were reduced. High NP concentrations (ZnO 100 ppm + MgO 100 ppm) were toxic. Moderate ZnO and MgO NP doses enhanced resilience, yield stability, and sustainable agriculture.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Physicochemical characterization and cancer cell antiproliferative effect of silver-doped magnesia nanoparticles",
+    "year": 2023,
+    "authors": [
+      "Mohamed Qasim Al-Fahdawi",
+      "Ahmed Faris Aldoghachi",
+      "Fatah H. Alhassan",
+      "Faris A. J. Al-Doghachi",
+      "Hussah Abdullah Alshwyeh",
+      "Abdullah Rasedee",
+      "Sulaiman Mohammed Alnasser",
+      "MOTHANNA SADIQ AL-QUBAISI",
+      "Wisam Nabeel Ibrahim"
+    ],
+    "journal": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2023.e15560",
+    "url": "https://doi.org/10.1016/j.heliyon.2023.e15560",
+    "open_access_url": "http://www.cell.com/article/S2405844023027676/pdf",
+    "abstract": "Silver-doped magnesia nanoparticles (Ag/MgO) were synthesized using the precipitation method and characterized by various techniques such as X-ray diffraction (XRD), Fourier transform infrared spectroscopy (FT-IR), thermal gravimetric analysis (TGA), Brunner-Emmett-Teller (BET) surface area measurements, and dispersive X-ray spectroscopy (EDX). The morphology of Ag/MgO nanoparticles was determined by transmission and scanning electron microscopy, which revealed cuboidal shaped nanoparticles with sizes ranging from 31 to 68 nm and an average size of 43.5 ± 10.6 nm. The anticancer effects of Ag/MgO nanoparticles were evaluated on human colorectal (HT29) and lung adenocarcinoma (A549) cell lines, and their caspase-3, -8, and -9 activities, as well as Bcl-2, Bax, p53, cytochrome C protein expressions were estimated. Ag/MgO nanoparticles showed selective toxicity towards HT29 and A549 cells while remaining relatively innocuous towards the normal human colorectal, CCD-18Co, and lung, MRC-5 cells. The IC 50 values of Ag/MgO nanoparticles on the HT29 and A549 cells were found to be 90.2 ± 2.6 and 85.0 ± 3.5 μg/mL, respectively. The Ag/MgO nanoparticles upregulated caspase-3 and -9 activities, downregulated Bcl-2, upregulated Bax and p53 protein expressions in the cancer cells. The morphology of the Ag/MgO nanoparticle treated HT29 and A549 cells was typical of apoptosis, with cell detachment, shrinkage, and membrane blebbing. The results suggest that Ag/MgO nanoparticles induce apoptosis in cancer cells and exhibit potential as a promising anticancer agent.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Antimalarial potential of Matricaria chamomilla-derived MgO nanoparticles against Plasmodium falciparum strains: an experimental study",
+    "year": 2025,
+    "authors": [
+      "Zahra Farzaneh",
+      "Haleh Hanifian",
+      "Mehdi Nateghpour",
+      "Gholamreza Hassanpour",
+      "Ahmad Raeisi",
+      "Mohammad Shabani",
+      "Leila Farivar",
+      "Aram Khezri",
+      "Seyed Ahmad Dehdast",
+      "Saeed Shahsavari"
+    ],
+    "journal": "BMC Complementary Medicine and Therapies",
+    "doi": "https://doi.org/10.1186/s12906-025-05081-9",
+    "url": "https://doi.org/10.1186/s12906-025-05081-9",
+    "open_access_url": "https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/s12906-025-05081-9",
+    "abstract": "BACKGROUND: The growing resistance of malaria parasites, particularly Plasmodium falciparum, to most antimalarial drugs underscores the urgent need for novel therapeutic strategies. Green-synthesized magnesium oxide nanoparticles (MgO NPs), prepared using Matricaria chamomilla, have shown promise in biomedical applications. This study presents the first evaluation of green-synthesized MgO NPs derived from M. chamomilla for their antiplasmodial effects against P. falciparum 3D7 and K1 strains. METHODS: M.chamomilla extract was used for the biosynthesis of MgO NPs, which were characterized by ultraviolet-visible (UV-Vis) spectroscopy, Fourier-transform infrared (FTIR) spectroscopy, field emission scanning electron microscopy (FESEM), dynamic light scattering (DLS), and MTT assays. The antiplasmodial activity of MgO NPs synthesized with varying solvent ratios (30:70, 50:50, and 70:30 mL of distilled water to ethanol) was evaluated in vitro. RESULTS: FESEM images revealed quasi-spherical MgO NPs with particle sizes ranging from 30 to 80 nm. DLS analysis showed hydrodynamic sizes of 183 nm, 161 nm, and 606 nm for the 30:70, 50:50, and 70:30 solvent ratios, respectively. The half-maximal inhibitory concentration (IC₅₀) values against the P. falciparum 3D7 strain were 0.19, 0.21, and 0.22 mg/mL for the 30:70, 50:50, and 70:30 ratios, respectively; against the K1 strain, the corresponding IC₅₀ values were 0.41, 0.45, and 0.42 mg/mL. CONCLUSION: The green-synthesized MgO NPs exhibited in vitro antiplasmodial activity against both chloroquine-sensitive and chloroquine-resistant P. falciparum strains. These findings support further investigation into their potential applications as antimalarial agents in preclinical models.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "One-Pot Biopreparation of Trimetallic ZnO–MgO–CuO Nanoparticles: Enhanced Cytotoxicity, Antibacterial Activities and Molecular Docking Studies",
+    "year": 2024,
+    "authors": [
+      "Temesgen Achamo Orshiso",
+      "Enyew Amare Zereffa",
+      "H. C. Ananda Murthy",
+      "Taye Beyene Demissie",
+      "Suresh K. Ghotekar",
+      "Khanderao Pagar",
+      "Onkar M. Pardeshi"
+    ],
+    "journal": "Chemistry Africa",
+    "doi": "https://doi.org/10.1007/s42250-023-00830-0",
+    "url": "https://doi.org/10.1007/s42250-023-00830-0",
+    "open_access_url": "https://link.springer.com/content/pdf/10.1007/s42250-023-00830-0.pdf",
+    "abstract": "Abstract Nowadays, metal oxide nanoparticles (MO NPs) are powerful tools for biological applications due to their distinctive features. Moreover, the biological efficacy of multimetallic NPs is more fascinating because of their structural modifications and synergistic effects. This study utilized the one-pot green route to fabricate trimetallic ZnO-MgO-CuO (ZMC) NPs employing a greener reducing agent from Artemisia abyssinica leaf extract (AALE). The crystal structure, size, compositions, shapes, and external topology of ZMC NPs were characterized by Fourier transform infrared (FTIR) , UV–Visible (UV–vis), X-ray diffraction (XRD) , scanning electron microscopy (SEM), energy-dispersive X-ray (EDX) , and transmission electron microscopy combined with selected area electron diffraction (TEM/HRTEM-SAED). The outcomes suggested that the bio-prepared ZMC NPs are highly crystalline and have hexagonal structures lattice with monoclinic symmetry and spherical morphology with average crystalline and particle sizes of 14.67 and 15.13 nm, respectively . Using MTT assay, the bio-prepared ZMC NPs demonstrated high inhibition percentage (94.37 ± 0.14 at 250 mg/mL) with an IC 50 value of 24.83 mg/mL for MCF-7 cell lines. The in-vitro antibacterial potential of ZMC NPs has been evaluated against four bacterial (Gram-positive and Gram-negative) strains and has demonstrated the highest inhibition zone (35 ± 0.03 mm ) against the S. aureus strain and the lowest inhibition zone (31 ± 0.11 ) against the E. coli strain. Moreover, ZMC NPs have also shown strong molecular binding interactions with amino acids of estrogen receptor (ERα), S. aureus , and E. coli with binding energies of − 9.85, − 12.31, and − 6.04 kcal/mole, respectively. Graphical Abstract",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green Magnesium Oxide Nanoparticles (MgO-NPs) As An Antibacterial Agent Against Multidrug-Resistant Bacteria Causing Tonsillitis",
+    "year": 2025,
+    "authors": [
+      "Zeinab Heussien",
+      "Naeima Yousef",
+      "Khaled Ebnalwaled AbdElfatah",
+      "Hanan Temark"
+    ],
+    "journal": "Assiut University Journal of Multidisciplinary Scientific Research",
+    "doi": "https://doi.org/10.21608/aunj.2025.363865.1117",
+    "url": "https://doi.org/10.21608/aunj.2025.363865.1117",
+    "open_access_url": "https://aunj.journals.ekb.eg/article_448013_a90e88dca30e5e7897a2a5ad30337cb2.pdf",
+    "abstract": "In this study, the potential of magnesium oxide nanoparticles (MgO-NPs) as an antibacterial agent against multidrug-resistant bacteria causing tonsillitis was investigated. The MgO-NPs were synthesized using either Neem, Black seeds, or NaOH (MgO-NPs/Neem, MgO-NPs/Black seeds, and MgO-NPs/NaOH). The efficacy of these nanoparticles on the biofilm of three bacteria (Staphylococcus aureus (MRSA), ß-hemolytic Streptococci (BHS) Streptococcus pyogenes, and α-hemolytic Streptococci Streptococcus pneumoniae) was evaluated. The morphology and structure of the MgO-NPs were characterized using various techniques such as X-ray diffraction (XRD), High-Resolution Transmission Electron Microscopy (HRTEM), Fourier Transform Infrared Spectroscopy (FTIR), and UV-vis Spectroscopy. Both HRTEM and XRD revealed the MgO-NPs as irregular spherical-shaped and the crystallite sizes of the MgO samples were determined to be 18.5 nm, 16.4 nm, and 18.2 nm for those prepared from NaOH, Neem extract, and Black seeds extract, respectively. The results demonstrated that MgO-NPs exhibited minimum inhibition concentration (MIC) ranging from 450 µg/ml to 540 µg/ml. Additionally, MgO-NPs showed effective activity against biofilm-forming pathogenic bacteria. These findings suggest that MgO-NPs have significant potential as cost-effective and environmentally friendly antibacterial and anti-biofilm agent for controlling and preventing biofilm-related infections in future clinical treatments.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green-synthesis of MgO and ZrO2 nanocomposites: physicochemical properties and antiplasmodial activity in a mouse model",
+    "year": 2025,
+    "authors": [
+      "Augustine Innalegwu Daniel",
+      "Sarah Udenyi Onogwu",
+      "Theresa Yebo Gara",
+      "Amuda Oladunni",
+      "Jimoh Oladejo Tijani",
+      "Samson O. Oselusi",
+      "Samad Hussein",
+      "Hazeezah Mustapha Garba",
+      "Aminat Oluwatoyin Salaudeen",
+      "Alechine Emmanuel Ameh",
+      "Marshall Keyster",
+      "Ashwil Klein"
+    ],
+    "journal": "Discover Applied Sciences",
+    "doi": "https://doi.org/10.1007/s42452-025-06815-7",
+    "url": "https://doi.org/10.1007/s42452-025-06815-7",
+    "open_access_url": "https://link.springer.com/content/pdf/10.1007/s42452-025-06815-7.pdf",
+    "abstract": "Malaria remains a significant global health burden, particularly in Sub-Saharan Africa, where drug resistance necessitates novel therapeutic strategies. This study evaluates the antiplasmodial potential of green-synthesized magnesium oxide (MgO) and zirconium oxide (ZrO 2 ) nanoparticles and their composite (Mg/ZrO 2 ) using Eucalyptus camaldulensis leaf extract. MgO, ZrO 2 , and MgO/ZrO 2 nanoparticles were synthesized and characterized using scanning electron microscopy (SEM), transmission electron microscopy (TEM), and X-ray diffraction (XRD), revealing crystalline structures with particle sizes ranging from 39 to 60 nm. Acute toxicity assessment in mice indicated an LD 50 > 2000 mg/kg bodyweight, confirming their safety. In vivo antiplasmodial activity was assessed using Plasmodium berghei -infected mice, with treatment groups receiving 50, 100, and 200 mg/kg bodyweight each of the nanoparticles. In the suppressive test, MgO-NPs, ZrO 2 -NPs, and MgO/ZrO 2 -NPs exhibited dose-dependent parasite inhibition of 66.79%, 34.72%, and 41.02% respectively at 200 mg/kg bodyweight. The curative test further confirmed parasite clearance, with MgO-NPs demonstrating the highest efficacy. Nanoparticle treatment also improved survival time and maintained body weight compared to untreated controls. The observed antiplasmodial effects is attributed to enhanced cellular uptake, reactive oxygen species (ROS) generation, and disruption of parasite metabolic pathways. These findings highlight the potential of MgO, ZrO₂ and MgO/ZrO 2 nanocomposites as promising candidates for antimalarial drug development, warranting further mechanistic studies and preclinical validation.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Green nanotechnology for the enhancement of antibacterial properties in lining leather: MgO-chitosan nanocomposite coating",
+    "year": 2024,
+    "authors": [
+      "Sobur Ahmed",
+      "Sajib Sarker Imon",
+      "Md. Jawad Hasan",
+      "Md. Samaul Alam"
+    ],
+    "journal": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2024.e39170",
+    "url": "https://doi.org/10.1016/j.heliyon.2024.e39170",
+    "open_access_url": "https://doi.org/10.1016/j.heliyon.2024.e39170",
+    "abstract": "Antimicrobial nanomaterials have received a lot of interest in recent years due to their potential to fight against microbial degradation, a common problem in leather products. In this study, a nanocomposite was synthesized with MgO nanoparticles prepared by Aloe vera leaf extract and chitosan (CS), as an innovative solution to this problem. Three nanocomposite samples (C1, C2, and C3) were formulated with varying ratios of MgO and chitosan and evaluated for antimicrobial efficacy against Escherichia coli and Bacillus subtilis. Leather treated with MgO/Chitosan nanocomposite (MgO/Chitosan-1:1) exhibited substantial inhibition zones of 13 mm and 12 mm against E. coli and B. subtilis , respectively. Characterization of MgO nanoparticles, chitosan, and MgO/CS nanocomposite was performed through FTIR, XRD, SEM, TGA, and cytotoxicity tests. The average particle size and crystallite size of MgO nanoparticles were found as 136 nm and 10.3 nm, respectively and a weight loss of 67 % for MgO/CS nanocomposite in thermogravimetric analysis. FTIR confirmed the successful incorporation of MgO nanoparticles into the chitosan matrix, evidenced by the presence of characteristic functional groups. Application of nanocomposite onto lining leather via spraying resulted in finished leather with improved color rub fastness, perspiration fastness, and thermal stability compared to untreated leather. In comparison to dry color rub fastness, wet color rub fastness was notably improved by the MgO/CS nanocomposite, with gray scale ratings ranging from 4/5 to 5. Perspiration fastness was marginally enhanced by the MgO/CS coating, with gray scale ratings ranging from 4/5 to 5 for both grain and flesh samples. Specifically, the coated leather exhibited a water vapor permeability (WVP) of 9.94 mg cm −2 .hr −1 that was lower than both uncoated (12.37 mg cm −2 .hr −1 ) and PVA-coated (11.22 mg cm −2 .hr −1 ) leather. This study presents a promising solution to the challenge of microbial degradation in leather products and highlights the potential of natural sources for synthesizing functional nanocomposites with diverse applications in materials science and biotechnology.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Synthesis and Adsorbent Performance of Modified Biochar with Ag/MgO Nanocomposites for Heat Storage Application",
+    "year": 2022,
+    "authors": [
+      "Rohini Thimmapura Venkatesh",
+      "N. Karthi",
+      "N. Kawin",
+      "T. Prakash",
+      "C. Ramesh Kannan",
+      "M. Karthigairajan",
+      "Ketema Bobe"
+    ],
+    "journal": "Adsorption Science & Technology",
+    "doi": "https://doi.org/10.1155/2022/7423102",
+    "url": "https://doi.org/10.1155/2022/7423102",
+    "open_access_url": "https://downloads.hindawi.com/journals/ast/2022/7423102.pdf",
+    "abstract": "Heat storage is a major problem in the world. Many research is going on the heat storage application. This research investigates the novel Ag/MgO/biochar nanocomposites for heat storage. Ag/MgO/biochar nanocomposites were fabricated using solvent-free ball milling techniques. According to several analytical measurements, the Ag/MgO nanoparticles in biochar are uniformly dispersed across the carbon interface. This type of adsorbent material has been characterized by different techniques such as X-ray diffraction pattern analysis (XRD), FTIR analysis, scanning electron microscope (SEM), and transmission electron microscope (TEM) as all indicate the surface morphology and successful ball milling synthesis of Ag/MgO nanocomposites. The UV visible spectroscopy wavelength range of AgNPs and MgONPs is 330 nm and 470 nm, respectively. FTIR analysis revealed that different functional groups of modified biochar nanocomposites such as O-H group are 3728 cm -1 and for C-H bond is 932 cm -1 , C-O group is 1420 cm -1 , and C=O is 1785 cm -1 , respectively. Adsorption tests showed that 1.0 gL -1 dosage with 60% phosphate removal, an ion, and 0.2 gL -1 of dosages that had 85% methylene blue decomposition, a charged synthetic dye, were the lowest absorption levels. This research suggests that ball milling offers the advantages of stabilization and chemical adaptability for customized remediation of different atmospheric contaminants. Ball milling is a facile and feasible process to fabricate carbon-metal-oxide nanomaterials.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Evaluation of Antioxidant and Antibacterial Property of Microwave Assisted Green Synthesis of Fe3O4 -MgO Nanocomposites",
+    "year": 2023,
+    "authors": [
+      "Lakkappa B. Anigol",
+      "Vinodkumar P. Sajjan",
+      "Prabhuodeyara M. Gurubasavaraj"
+    ],
+    "journal": "Indian Journal of Science and Technology",
+    "doi": "https://doi.org/10.17485/ijst/v16i24.629",
+    "url": "http://dx.doi.org/10.17485/ijst/v16i24.629",
+    "open_access_url": "https://sciresol.s3.us-east-2.amazonaws.com/IJST/Articles/2023/Issue-24/IJST-2023-629.pdf",
+    "abstract": "Objectives: To synthesize Magnesium oxide, iron oxide nanoparticles and Fe3O4-MgO nanocomposite using agro waste of lemon peel extract (LPE) and to examine their antioxidant and antibacterial activity. Methods: MgO, Fe3O4 NPs and Fe3O4–MgO nanocomposite by microwave-assisted technique using LPE. Feature techniques such as UV-Visible spectroscopy, X-ray diffraction (XRD), Thermo gravimetric analysis (TGA) and Scanning electron microscope (SEM) were performed to characterize the prepared material in terms of morphology and structure. Furthermore, Fourier transform infrared (FTIR) spectroscopy analysis was used to identify the possible functional groups present in the synthesis of MgO, Fe3O4 NPs and Fe3O4-MgO nanocomposite. Finding: Powder XRD confirmed the formation of MgO, Fe3O4 NPs and Fe3O4- MgO nanocomposite, SEM analysis confirmed that Iron oxide and Magnesium oxide nanoparticles and Fe3O4-MgO nanocomposite are mostly in spherical shape, while TG analysis indicated the greater thermal stability of nanoparticles as well as nanocomposite. All Synthesized nanoparticles and nanocomposite showed good antibacterial activity against gram positive and gram-negative bacterial strains (IC50 value are 8.32, 8.15 & 8.13 and 7.23, 7.57 & 7.47 mg/mL respectively). These metal oxide NPs showed antioxidant activities against DPPH (less than 85%) but enhancing activity was found for Fe3O4- MgO nanocomposite (89.95%). Novelty: These results suggested that LPE derived Fe3O4-MgO nanocomposites can be used as an effective antioxidant and antibacterial agent in biomedical applications. Keywords: Lemon Peels Extract; Green Synthesis; Nanocomposites; Antioxidant Activity; Hemolytic Assay; Antibacterial Activity",
+    "source": "OpenAlex"
+  }
+]

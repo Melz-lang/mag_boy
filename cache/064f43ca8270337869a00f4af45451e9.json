@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Tapping Into Tinospora crispa and Tinospora cordifolia Bioactive Potentials Via Antioxidant, Antiglycation and GC-MS Analyses",
+    "year": 2024,
+    "authors": [
+      "Luqman Jaya",
+      "Zunika Amit",
+      "Teknowilie Anak Singa",
+      "Patrick Nwabueze Okechukwu",
+      "Mohd Johari Ibahim",
+      "Aisha Mohd Din",
+      "Gabriele Ruth Anisah Froemming"
+    ],
+    "journal": "Malaysian Applied Biology",
+    "doi": "https://doi.org/10.55230/mabjournal.v53i6.2",
+    "url": "https://doi.org/10.55230/mabjournal.v53i6.2",
+    "open_access_url": "https://jms.mabjournal.com/index.php/mab/article/download/2816/996",
+    "abstract": "Tinospora crispa and Tinospora cordifolia are plant species that are commonly used in traditional medicine, such as Ayurvedic medicine, renowned for their therapeutic roles in addressing diverse health issues, including diabetes. These plants are esteemed for their ability to counter oxidative stress through electron donation which is a prominent feature of antioxidants. However, a sole assessment of their antioxidant effectiveness is insufficient to holistically understand their antioxidative capabilities. This study aimed to study the antioxidative and antiglycation properties exhibited by T. crispa and T. cordifolia. This evaluation encompassed a range of tests measuring radical scavenging activity (DPPH assay), capacity for reducing ferric ions (FRAP assay), and their antiglycation potential (BSA-MGO assay). GC-MS analysis was employed to identify compounds with antioxidative properties within T. crispa and T. cordifolia. The stems and leaves of T. crispa and T. cordifolia underwent solvent extraction using 90% methanol and hot distilled water. Notably, the methanolic extract of T. cordifolia displayed the most robust radical scavenging activity, evident from its lowest IC50 value, 0.03 ± 0.00 mg/mL in the DPPH assay. Conversely, the methanolic extract of T. crispa exhibited the lowest IC50 value, 0.19 ± 0.00 mg/mL in the FRAP assay. Additionally, the methanolic extract of T. cordifolia showcased a minimal IC50 value of 0.52 ± 0.18 mg/mL in the BSA-MGO antiglycation assay. It’s worth noting that the methanolic extracts of both T. crispa and T. cordifolia outperformed their hot water counterparts in terms of antioxidative activity, potentially due to the presence of phytochemical compounds such as phenol, 4-vinyl guaiacol, guaiacol, syringol, and vanillin in the methanolic extracts. The study highlights the potent antioxidative properties of T. crispa and T. cordifolia in supporting their traditional medicinal use and leads the way for the development of antioxidant therapies, particularly for managing oxidative stress-related conditions such as diabetes.",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Qualitative role of heterogeneous catalysts in biodiesel production from Jatropha curcas oil",
+    "year": 2020,
+    "authors": [
+      "Fatai Alade Aderibigbe",
+      "Sherif Ishola Mustapha",
+      "Tunmise Latifat Adewoye",
+      "Ishaq Alhassan Mohammed",
+      "Adebola Bukola Gbadegesin",
+      "Faith Emmanuel Niyi",
+      "Opeyemi Idowu Olowu",
+      "Akinpelumi Gabriel Soretire",
+      "Harvis Bamidele Saka"
+    ],
+    "journal": "Biofuel Research Journal",
+    "doi": "https://doi.org/10.18331/brj2020.7.2.4",
+    "url": "https://doi.org/10.18331/brj2020.7.2.4",
+    "open_access_url": "https://doi.org/10.60692/w6mp8-mp276",
+    "abstract": "Biodiesel properties are in general attributed to the composition and properties of the oil feedstock used, overlooking the possible impacts of the catalyst preparation details. In light of that, the impacts of different catalyst preparation techniques alongside those of different support materials on the yield, composition, and fuel properties of biodiesels produced from the same oil feedstock were investigated. More specifically, tri-metallic (Fe-Co-Ni) catalyst was synthesized through two different techniques (green synthesis and wet impregnation) using MgO or ZnO as support material. The generated catalyst pairs, i.e., Fe-Co-Ni/MgO and Fe-Co-Ni/ZnO prepared by wet impregnation and Fe-Co-Ni-MgO and Fe-Co-Ni-ZnO prepared by green synthesis (using leaf extracts) were used in the transesterification process of Jatropha curcas oil. Detailed morphological properties, composition, thermal stability, crystalline nature, and functional groups characterization of the catalysts were also carried out. Using Box-Behnken Design response surface methodology, it was found that the green-synthesized Fe-Co-Ni-MgO catalyst resulted in the highest biodiesel yield of 97.9%. More importantly, the fatty acid methyl ester (FAME) profiles of the biodiesels produced using the four catalysts as well as their respective fuel properties were different in spite of using the same oil feedstock.",
+    "source": "OpenAlex"
+  }
+]

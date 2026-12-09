@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>MagBoy — MgO Research Explorer</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <!-- 3D BACKGROUND -->
+    <div class="scene">
+
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="orb orb-three"></div>
+
+        <div class="grid-floor"></div>
+
+    </div>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-mark">
+                MgO
+            </div>
+
+            <div>
+                <strong>MagBoy</strong>
+                <span>Research Explorer</span>
+            </div>
+
+        </div>
+
+
+        <div class="nav-links">
+
+            <a href="#search">
+                Search
+            </a>
+
+            <a href="#about">
+                About
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    🧪 MgO NANOPARTICLE RESEARCH
+                </div>
+
+                <h1>
+                    Discover the
+                    <span>hidden science</span>
+                    behind MgO nanoparticles.
+                </h1>
+
+                <p class="hero-text">
+
+                    Search scientific literature across
+                    multiple academic sources and uncover
+                    synthesis methods, plant sources,
+                    morphology and nanoparticle size.
+
+                </p>
+
+
+                <div class="hero-actions">
+
+                    <button
+                        class="primary-button"
+                        onclick="scrollToSearch()"
+                    >
+                        Start exploring →
+                    </button>
+
+                    <div class="source-pill">
+
+                        <span class="pulse"></span>
+
+                        OpenAlex + Crossref
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 3D MgO CARD -->
+
+            <div class="hero-visual">
+
+                <div class="molecule">
+
+                    <div class="atom atom-1">Mg</div>
+                    <div class="atom atom-2">O</div>
+                    <div class="atom atom-3">Mg</div>
+                    <div class="atom atom-4">O</div>
+                    <div class="atom atom-5">Mg</div>
+
+                    <div class="bond bond-1"></div>
+                    <div class="bond bond-2"></div>
+                    <div class="bond bond-3"></div>
+                    <div class="bond bond-4"></div>
+
+                </div>
+
+                <div class="floating-card card-top">
+
+                    <span>🌱</span>
+
+                    <div>
+                        <strong>Green synthesis</strong>
+                        <small>Plant mediated</small>
+                    </div>
+
+                </div>
+
+
+                <div class="floating-card card-bottom">
+
+                    <span>🔬</span>
+
+                    <div>
+                        <strong>Particle size</strong>
+                        <small>Extracting nanoscale data</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH -->
+
+        <section
+            class="search-section"
+            id="search"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <div class="section-label">
+                        RESEARCH SEARCH
+                    </div>
+
+                    <h2>
+                        What are you looking for?
+                    </h2>
+
+                    <p>
+                        Search by plant, synthesis method,
+                        or MgO nanoparticle topic.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="search-panel">
+
+                <div class="search-main">
+
+                    <label>
+                        Plant / research topic
+                    </label>
+
+                    <div class="autocomplete-wrapper">
+
+                        <input
+                            id="plantInput"
+                            type="text"
+                            autocomplete="off"
+                            placeholder="e.g. Moringa oleifera"
+                        >
+
+                        <div
+                            id="suggestions"
+                            class="suggestions"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="search-field">
+
+                    <label>
+                        From year
+                    </label>
+
+                    <input
+                        id="yearInput"
+                        type="number"
+                        min="1900"
+                        max="2100"
+                        placeholder="All years"
+                    >
+
+                </div>
+
+
+                <button
+                    class="search-button"
+                    onclick="searchPapers()"
+                >
+
+                    <span>Search</span>
+
+                    <span>⌕</span>
+
+                </button>
+
+            </div>
+
+
+            <div class="search-hint">
+
+                💡 Leave the year empty to search
+                <strong>all available years</strong>.
+
+            </div>
+
+
+            <!-- LOADING -->
+
+            <div
+                id="loading"
+                class="loading hidden"
+            >
+
+                <div class="spinner"></div>
+
+                <span>
+                    Searching academic literature...
+                </span>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+
+            <div
+                id="statistics"
+                class="statistics hidden"
+            ></div>
+
+
+            <!-- RESULTS -->
+
+            <section
+                id="results"
+                class="results"
+            ></section>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section
+            class="about"
+            id="about"
+        >
+
+            <div class="about-card">
+
+                <div class="about-icon">
+                    🧬
+                </div>
+
+                <div>
+
+                    <div class="section-label">
+                        ABOUT MAGBOY
+                    </div>
+
+                    <h2>
+                        From papers to research intelligence.
+                    </h2>
+
+                    <p>
+
+                        MagBoy is designed to help researchers
+                        find MgO nanoparticle studies and extract
+                        useful experimental information such as
+                        plant sources, synthesis methods,
+                        morphology and particle size.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <strong>MagBoy</strong>
+
+        <span>
+            MgO Nanoparticle Research Explorer
+        </span>
+
+    </footer>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>

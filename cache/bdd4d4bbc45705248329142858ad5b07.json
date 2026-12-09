@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Segregation of Yttrium at the Mg/MgO interface in an Mg-0.5Y Alloy",
+    "year": 2023,
+    "authors": [
+      "Shihao Wang",
+      "Yun Wang",
+      "Quentin Mathieu Ramasse",
+      "Rainer Schmid‐Fetzer",
+      "Z. Fan"
+    ],
+    "journal": "Acta Materialia",
+    "doi": "https://doi.org/10.1016/j.actamat.2023.119147",
+    "url": "https://doi.org/10.1016/j.actamat.2023.119147",
+    "open_access_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1359645423004780-ga1_lrg.jpg",
+    "abstract": "Interfacial segregation of selected elements can be exploited to manipulate the potency of solid substrates for heterogeneous nucleation, thus controlling the solidification process. As the native inclusions in Mg alloys, MgO acts as the nucleating substrate, but it has rarely been studied in terms of its interactions with alloying elements. In this work, investigations of yttrium (Y) segregation at interfaces between native MgO particles and Mg in an Mg-0.5Y alloy were carried out by state-of-the-art aberration-corrected scanning transmission electron microscopy (STEM) and associated spectroscopy. Experimental results show that native MgO particles in Mg-0.5Y possess two typical morphologies: truncated octahedron primarily faceted by {111}MgO and minorly by {100}MgO, and cubic shape with unique {100}MgO facets. Y atoms are found to segregate at both Mg/{111}MgO and Mg/{100}MgO interfaces, leading to the formation of two different 2-dimensional compounds (2DCs). The 2DC at the Mg/{111}MgO interface is identified as two atomic layers of a face-centered cubic Y2O3 phase in terms of crystal structure and chemistry, whilst it is an Mg(Y)-O monolayer at the Mg/{100}MgO interface, coherently matching with the terminating {100}MgO plane. Discussion is focused on the mechanisms underlying the formation of the 2DCs, their effects on the nucleation potency of MgO particles, and grain refinement. This work sheds light on how heterogeneous nucleation can be manipulated by altering the nucleation potency of a substrate through deliberately promoting elemental segregation of carefully chosen element(s).",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Simulado Detran MG",
+    "year": 2026,
+    "authors": [
+      "Easy Quizzz"
+    ],
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "doi": "https://doi.org/10.5281/zenodo.19009285",
+    "url": "https://doi.org/10.5281/zenodo.19009285",
+    "open_access_url": "https://doi.org/10.5281/zenodo.19009285",
+    "abstract": "O documento intitulado \"Simulado Detran MG\" é uma ferramenta educacional desenvolvida para auxiliar candidatos que estão se preparando para o exame de habilitação em Minas Gerais. Este simulado oferece uma série de questões que abrangem as principais regras de trânsito, sinalização, legislação e conhecimentos gerais essenciais para o aproveitamento na prova do Detran. Com um formato interativo e acessível, o material visa aprimorar o aprendizado dos usuários, proporcionando uma experiência de estudo mais eficaz. Os candidatos têm a oportunidade de testar seus conhecimentos e se familiarizar com o tipo de questões que encontrarão no exame oficial, aumentando suas chances de aprovação. Este documento é especialmente relevante para aqueles que buscam obter a carteira de motorista ou querem revisar suas habilidades de direção de maneira prática e objetiva. Página Original: https://www.easy-quizzz.com/br/licencas/detran/simulado-detran-mg-pdf/",
+    "source": "OpenAlex"
+  },
+  {
+    "title": "Reactions and Morphologies of Mg and Mg/Teflon/Viton Particles during Oxidation",
+    "year": 2023,
+    "authors": [
+      "Yifan Li",
+      "Yifan Li",
+      "Jie Wang",
+      "Dong Shen",
+      "Haoying Liu",
+      "Dongming Song",
+      "Yanchun Li",
+      "Yanchun Li"
+    ],
+    "journal": "Metals",
+    "doi": "https://doi.org/10.3390/met13020417",
+    "url": "https://doi.org/10.3390/met13020417",
+    "open_access_url": "https://www.mdpi.com/2075-4701/13/2/417/pdf?version=1676633522",
+    "abstract": "A thorough investigation on the reactions and morphologies of Mg particles and Mg/Teflon/Viton (MTV) during oxidation were conducted via thermal gravity-differential scanning calorimetry (TG-DSC) and scanning electronic microscopy. The results showed that the oxidation of Mg is fast. It merely changed the metallic luster of Mg before 550 °C, and only a few particles changed to a white irregular shape at 600 °C. However, all of the Mg particles oxidized to porous irregular shaped MgO at 650 °C. Herein, the oxidation of Mg particles ended by its melting point, and the whole process is a solid–gas-phase reaction. On the other hand, when MTV reacted in air, the reaction could be divided into two stages: the fluorination of Mg and the oxidation of the exceeded Mg. In the first stage, a dense MgF2 shell was formed by the solid–solid fluorination. The dense MgF2 shell could impede the oxidation of Mg. As a result, the oxidation of Mg began after its melting. Furthermore, liquid Mg could vaporize at higher temperature, which could burst out from the MgF2 shell and react with oxygen. The MgF2 shell exhibited a dense feature, not only protecting the Mg particles from the heterogeneous oxidation at lower temperature, but also facilitates the homogeneous oxidation at higher temperature.",
+    "source": "OpenAlex"
+  }
+]
